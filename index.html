@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+    crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="./style.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+  <section>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg  d-block d-none d-lg-block">
+        <div class="container-fluid">
+          <a class="navbar-brand  " href="#">
+            <img src="./images/images.png" alt="no image" class="img-height">
+          </a>
+          <button class="navbar-toggler " type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-auto">
+              <li class="nav-item">
+                <a class="nav-link text-dark ms-2 hov" aria-current="page" href="#">HOME</a>
+              </li>
+
+              <li class="nav-item dropdown ">
+                <a class="nav-link dropbtn text-dark ms-2 hov " href="#" role="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  PAGES <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                    class="bi bi-chevron-down pt-2" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                      d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708" />
+                  </svg>
+                </a>
+                <ul class="dropdown-menu ">
+                  <li><a class="dropdown-item hov" href="#">OUR TEAM</a></li>
+                  <li><a class="dropdown-item py-2 hov" href="#">ABOUT US</a></li>
+
+                  <li><a class="dropdown-item py-2 hov" href="#">FAQ</a></li>
+                  <li><a class="dropdown-item py-2 hov" href="#">LANDING</a></li>
+                  <li><a class="dropdown-item py-2 hov" href="#">OUR PROJECTS</a></li>
+                  <li><a class="dropdown-item py-2 hov" href="#">OUR BLOG</a></li>
+                </ul>
+
+              </li>
+
+              <!-- <div class="dropdown pt-2">
+                <a class="dropbtn text-decoration-none ms-2 mt-2 hov">PAGES <svg xmlns="http://www.w3.org/2000/svg"
+                    width="16" height="16" fill="currentColor" class="bi bi-chevron-down pt-2" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                      d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708" />
+                  </svg></a>
+                <div class="dropdown-content">
+                  <a href="#" class="hov">OUR TEAM</a>
+                  <a href="#" class="hov">ABOUT US</a>
+                  <a href="#" class="hov">FAQ</a>
+                  <a href="#" class="hov">LANDING</a>
+                  <a href="#" class="hov">OUR PROJECTS</a>
+                  <a href="#" class="hov">OUR BLOG</a>
+                </div>
+              </div> -->
+              <li class="nav-item">
+                <a class="nav-link text-dark ms-1 hov" href="#">CONTACT</a>
+              </li>
+            </ul>
+            <div class="d-block d-none d-lg-block">
+              <i class="fa-solid fa-phone-volume fs-3 bg-warning p-2 text-white rounded-5"></i>
+            </div>
+            <div class="d-flex d-block d-block d-none d-lg-block">
+              <span class="fw-bold ps-2 ">Need Help! <br>
+                <h6 class="text-warning fw-bold ps-2">+1 (234) 567-8910</h6>
+              </span>
+
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </section>
+
+
+  <section>
+    <div
+      class="conatiner d-block d-flex align-items-center justify-content-between justify-content-md-around d-lg-none">
+      <div class="mt-4 mb-3">
+        <a class="navbar-brand ps-5 m" href="#">
+          <img src="./images/images.png" alt="no image" class="img-height">
+        </a>
+
+      </div>
+      <div>
+        <button class="btn ps-5 ms-5  " type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasOne"
+          aria-controls="staticBackdrop">
+          <i class="fa-solid fa-bars fs-1"></i>
+        </button>
+
+         <div class="offcanvas offcanvas-start offcanvas1 w-75 footer-bg " data-bs-backdrop="static" tabindex="-1" id="offcanvasOne"
+          aria-labelledby="staticBackdropLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="staticBackdropLabel"></h5>
+            <button type="button" class="btn-close close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body ps-5 ms-5">
+            <div>
+              <a class="nav-link text-dark ms-2 hov text-white" aria-current="page" href="#">Home</a>
+              <a class="nav-item dropdown ">
+                <a class="nav-link dropbtn text-dark ms-2 hov pt-3 text-white" href="#" role="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+                  Pages <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                    class="bi bi-chevron-down pt-2 " viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                      d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708" />
+                  </svg>
+                </a>
+                <ul class="dropdown-menu bg-dark">
+                  <li><a class="dropdown-item hov text-white" href="#">OUR TEAM</a></li>
+                  <li><a class="dropdown-item py-2 text-whitw hov text-white" href="#">ABOUT US</a></li>
+
+                  <li><a class="dropdown-item py-2 hov text-white" href="#">FAQ</a></li>
+                  <li><a class="dropdown-item py-2 hov text-white" href="#">LANDING</a></li>
+                  <li><a class="dropdown-item py-2 hov text-white" href="#">OUR PROJECTS</a></li>
+                  <li><a class="dropdown-item py-2 hov text-white" href="#">OUR BLOG</a></li>
+                </ul>
+
+              </a>
+
+              <a class="nav-link text-dark  hov pt-3 ps-2 text-white" href="#">Contact</a>
+               
+
+            </div>
+          </div>
+
+
+        </div> 
+      </div>
+      
+      <!-- <div class="d-none d-md-block d-lg-none">
+        
+        <span class="fw-bold ">Need Help! <br>
+          <h6 class="text-warning fw-bold">+1 (234) 567-8910</h6>
+        </span>
+
+      </div> -->
+
+
+      <div class="d-flex">
+        
+             <div class=" d-none d-md-block">
+               <i class="fa-solid fa-phone-volume fs-3 bg-warning p-2 text-white rounded-5   "></i>
+             </div>
+            
+            <div class="d-flex  d-none d-md-block">
+              <span class="fw-bold  ps-2">Need Help! <br>
+                <h6 class="text-warning fw-bold ps-2">+1 (234) 567-8910</h6>
+              </span>
+
+            </div>
+      </div>
+      
+    </div>
+  </section>
+
+
+
+  <section>
+    <div class="container-fluid bg-image">
+      <div class="bg-image">
+        <h1 class="text-center text-white bgimage-font fw-bold team-font">OUR TEAM</h1>
+        <p class="text-center text-white p-2 team p">Sample text. Click to select the Text Element. Lorem ipsum dolor
+          sit
+          amet, consectetur adipiscing elit.</p>
+
+        <div class="text-center  ">
+          <button type="button" class="btn btn-warning  rounded-pill py-3 px-5 fw-bold  btn2 border-0 mt-4">OUR
+            MISSION</button>
+
+          <button type="button"
+            class="btn border-light border-2  rounded-pill py-3 px-5 fw-bold  btn2 mt-4 ms-lg-3 btn22">DONATE
+            NOW</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="c1">
+
+    <div class="container ">
+      <h1 class="text-center fw-bold pt-5 united-font">United States Team </h1>
+      <div class="row mt-5">
+        <div class="col-12 col-lg-6">
+          <div class="card mb-3 border-0 rounded-0" style="max-width: 740px;">
+            <div class="row g-0 p-3">
+              <div class="col-md-5">
+                <img src="./images/man1.jpg" class="img-fluid rounded-circle united-img p-3" alt="no imagae">
+              </div>
+              <div class="col-md-7">
+                <div class="card-body">
+                  <h5 class="card-title card-title1 fw-bold p-2">Founder/President</h5>
+                  <h4 class="fw-bold p-2">Bob Brown</h4>
+                  <p class="card-text card-text1 p-2">Glavi amet ritnisl libero molestie ante ut fringilla purus eros
+                    quis glavrid
+                    from dolor amet iquam lorem bibendum.</p>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-12 col-lg-6">
+          <div class="card mb-3 border-0 rounded-0" style="max-width: 740px;">
+            <div class="row g-0 p-3">
+              <div class="col-md-5">
+                <img src="./images/man2.jpg" class="img-fluid rounded-circle united-img p-3" alt="no imagae">
+              </div>
+              <div class="col-md-7">
+                <div class="card-body">
+                  <h5 class="card-title card-title1 fw-bold p-2">Vice President</h5>
+                  <h4 class="fw-bold p-2">John Grant</h4>
+                  <p class="card-text p-2 card-text1">Glavi amet ritnisl libero molestie ante ut fringilla purus eros
+                    quis glavrid from dolor amet iquam lorem bibendum</p>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-12 col-lg-6">
+          <div class="card mb-3 border-0 rounded-0" style="max-width: 740px;">
+            <div class="row g-0 p-3">
+              <div class="col-md-5">
+                <img src="./images/woman1" class="img-fluid rounded-circle united-img p-3" alt="no imagae">
+              </div>
+              <div class="col-md-7">
+                <div class="card-body">
+                  <h5 class="card-title card-title1 fw-bold p-2">creative leader</h5>
+                  <h4 class="fw-bold p-2">Irma Maxwell</h4>
+                  <p class="card-text card-text1 p-2">Glavi amet ritnisl libero molestie ante ut fringilla purus eros
+                    quis glavrid
+                    from dolor amet iquam lorem bibendum.</p>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6 mb-5">
+          <div class="card mb-3 border-0 rounded-0" style="max-width: 740px;">
+            <div class="row g-0 p-3">
+              <div class="col-md-5">
+                <img src="./images/woman2.jpg" class="img-fluid rounded-circle united-img p-3" alt="no imagae">
+              </div>
+              <div class="col-md-7">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold p-2 card-title1">Secretary</h5>
+                  <h4 class="fw-bold p-2">Ann Richmond</h4>
+                  <p class="card-text card-text1 p-2">Glavi amet ritnisl libero molestie ante ut fringilla purus eros
+                    quis glavrid from dolor amet iquam lorem bibendum</p>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section>
+
+    <div class="container">
+      <h1 class="fw-bold mt-5 text-center united-font">Meet Our Global Team</h1>
+
+      <div class="row">
+        <div class="col-sm-12 col-md-6 ">
+          <div class="card mb-3 border-0 mt-5" style="max-width: 540px;">
+            <div class="row g-0">
+              <div class="col-md-4 text-center">
+                <img src="./images/543.jpg" class="img-fluid our-team1" alt="no image">
+              </div>
+              <div class="col-md-8 ">
+                <div class="card-body my-3 text-center text-lg-start">
+                  <h5 class="card-title our-team-heading fw-bold ">Shane Reynolds</h5>
+                  <p class="our-team-font"><i>Learning Resource Staff</i> </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-12 col-md-6">
+          <div class="card mb-3 border-0 mt-5" style="max-width: 540px;">
+            <div class="row g-0">
+              <div class="col-md-4 text-center">
+                <img src="./images/02.png" class="img-fluid our-team1" alt="no image">
+              </div>
+              <div class="col-md-8 ">
+                <div class="card-body my-3 text-center text-lg-start">
+                  <h5 class="card-title our-team-heading fw-bold ">Nicole Dumas</h5>
+                  <p class="our-team-font"> <i>Junior Finance Officer</i></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="row">
+        <div class="col-sm-12 col-md-6">
+          <div class="card mb-3 border-0 mt-5" style="max-width: 540px;">
+            <div class="row g-0">
+              <div class="col-md-4 text-center">
+                <img src="./images/5.jpg" class="img-fluid our-team1" alt="no imgage">
+              </div>
+              <div class="col-md-8 ">
+                <div class="card-body my-3 text-center text-lg-start">
+                  <h5 class="card-title our-team-heading fw-bold">Loratte Rowland</h5>
+                  <p class="our-team-font"><i>Senior Program Officer</i></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-12 col-md-6">
+          <div class="card mb-3 border-0 mt-5" style="max-width: 540px;">
+            <div class="row g-0">
+              <div class="col-md-4 text-center">
+                <img src="./images/679.jpg" class="img-fluid our-team1" alt="no image">
+              </div>
+              <div class="col-md-8 ">
+                <div class="card-body my-3 text-center text-lg-start">
+                  <h5 class="card-title our-team-heading fw-bold ">Chung Schlueter</h5>
+                  <p class="our-team-font"> <i>Communications Officer</i></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-sm-12 col-md-6">
+          <div class="card mb-3 border-0 mt-5" style="max-width: 540px;">
+            <div class="row g-0">
+              <div class="col-md-4 text-center">
+                <img src="./images/04.png" class="img-fluid our-team1" alt="no image">
+              </div>
+              <div class="col-md-8 ">
+                <div class="card-body my-3  text-center text-lg-start">
+                  <h5 class="card-title our-team-heading fw-bold">David Bell</h5>
+                  <p class="our-team-font"> <i>Learning Resources Staff</i></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-12 col-md-6">
+          <div class="card mb-3 border-0 mt-5" style="max-width: 540px;">
+            <div class="row g-0">
+              <div class="col-md-4 text-center">
+                <img src="./images/05.png" class="img-fluid our-team1" alt="no image">
+              </div>
+              <div class="col-md-8 ">
+                <div class="card-body my-3 text-center text-lg-start">
+                  <h5 class="card-title our-team-heading fw-bold">Lindsay Watson </h5>
+                  <p class="our-team-font"> <i>Learning Resource Staff</i></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="text-center pt-5">Images from <a href="" class=" text-dark link-offset-2 line ">Freepik</a></p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="mt-5 volunteer-background">
+
+    <div class="container ">
+      <h1 class="text-center fw-bold become  d-flex align-items-center justify-content-center ">Become a
+        Volunteer</h1>
+      <p class="text-center become-font d-flex align-items-center justify-content-center  pt-3">Sample text. Click to
+        select
+        the Text Element.</p>
+      <div class=" d-flex align-items-center justify-content-center">
+        <button type="button" class="btn border-light border-3 p-3 rounded-5 fw-bold join-button  my-4 ms-3 pt">JOIN
+          US</button>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section>
+    <div class="container-fluid ">
+      <div class="row ">
+        <div class="col-sm-12 col-md-12 col-lg-6 px-0">
+          <!-- <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d434845.5287040156!2d-74.30157310566372!3d40.661000669770466!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25f36e7b5a553%3A0x9c0aafc4ac84110e!2sAstoria%2C%20Queens%2C%20NY!5e0!3m2!1sen!2sus!4v1747732207144!5m2!1sen!2sus"
+            width="100%" height="610" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe> -->
+
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3897.2912854374845!2d76.61599597331464!3d12.36341042792407!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baf7b5cd7ef4771%3A0xff8d99a31aa3ef84!2sStar%20Knowledge!5e0!3m2!1sen!2sin!4v1747833214558!5m2!1sen!2sin"
+            width="100%" height="610" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="col-sm-12 col-md-12 col-lg-6 ">
+          <h1 class="fw-bold text-center pt-5  united-font">Get in touch</h1>
+          <form action="" class="p-5">
+            <label for="">Name</label><br>
+            <input type="text" id="name" placeholder="Enter Your Name " class="form-control  border-0 mt-2"
+              style="outline: none; box-shadow: none;">
+            <hr / class="w-100 mx-auto mx-lg-0 thick ">
+
+            <label for="">Email</label>
+            <input type="text" id="name" placeholder="Enter a valid email address" class="form-control border-0" style="outline: none;
+          box-shadow: none;">
+            <hr / class="w-auto thick">
+            <label for="">Message</label>
+            <textarea name="comment" form="usrform" rows="3" class="form-control border-0 w-75"
+              style="outline: none; box-shadow: none;"></textarea>
+            <hr / class="w-auto thick">
+            <div class=" col-12 col-md-12  w-100 ">
+              <button id="submit" class="btn btn-warning  btn1 rounded-5 p-3 w-100" type="button">
+                <b>SUBMIT</b></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container-fluid foo-bg">
+      <div class="row ">
+        <div class="col-md-7 col-lg-5 col-xl-4 mt-5 m-lg-5 pt-xl-4">
+          <div class="row">
+            <div class="card border-0 ps-4 foo-bg rounded-0 " style="width: 25rem;">
+              <img src="./images/Untitled-3.png" class="card-img-top p-4" alt="no image" style="width: 300px;">
+            </div>
+            <div class="card-body">
+              <p class="card-text text-white lis ms-lg-5  text-sm-center text-lg-start text-md-start px-5 ln-h1  p-lg-0">
+                Our approach prioritizes quality over quantity, ensuring that charity
+                work
+                is rooted in compassion and respect, preserving the dignity of those we serve.</p>
+            </div>
+          </div>
+          <p class="text-white pt-0 pt-lg-4 pt-3  text-md-start  ms-4 ps-3  ">Images from <a href=""
+              class="a3 line1 link-offset-2 ">Freepik</a></p>
+        </div>
+        <div class="col-md-5 col-lg-4 col-xl-3 p-lg-5 mt-lg-5 p-5 p-lg-0 ms-lg-0 mt-md-5 pt-xl-5 ">
+          <div class="card-body lis p-0  ">
+            <p class="card-title text-white ms-1 letters">QUICK LINKS</p>
+             <hr  class=" w-auto ms-0 bor " style="color: white;">
+            <p class="card-text  ms-0">
+            <ul type="none" class="text-start  px-0 mx-1 ">
+              <div class=" ">
+                <li class="nav-item ">
+                  <a class="nav-link active text-white a1 link-offset-2" aria-current="page" href="#">FAQs</a>
+
+                <li class="pt-2"> <a href="#" class="a1  my-2 link-offset-2">What We Do</a></li>
+                <li class="pt-2"> <a href="#" class="a1  pt-2 link-offset-2">Contact Us</a></li>
+                <li class="pt-2"> <a href="#" class="a1  py-2 link-offset-2">Our Blog</a></li>
+                <li class="pt-2"> <a href="#" class="a1  py-2 link-offset-2">Blog</a></li>
+              </div>
+            </ul>
+            <div>
+              <a href=""><i class="fa-brands fa-facebook  text-white"></i></a>
+              <a href=""> <i class="fa-brands fa-x-twitter text-white ms-3"></i></a>
+              <a href=""><i class="fa-brands fa-instagram text-white ms-3"></i></a>
+            </div>
+            </p>
+          </div>
+        </div>
+
+
+        <div class="col-md-12 col-lg-5 col-xl-3 p-lg-5 p-0 mt-lg-5 pt-2 pt-lg-5 pt-xl-5 mt-3 px-5 p-lg-0 ms-lg-0">
+          <div class="card-body lis p-0 ms-0 ms-lg-4 ms-xl-0 ">
+            <p class="card-title text-white ms-2 text-lg-start letters">GET IN TOUCH</p>
+            <hr / class="text-white w-auto bor">
+            <p class="card-text  ms-0">
+            <div class="text-white">
+              <i class="fa-solid fa-location-dot ms-2" style="color: #ffffff;"> </i>
+              <span class="ps-2 ms-2 ln-h">14 E 12th St, New York, NY 10007, United States</span>
+            </div>
+
+            <div class="text-white  mt-4 ms-2">
+              <i class="fa-solid fa-envelope " style="color: #ffffff;"></i>
+              <span class="ps-2 a1 ms-2 link-offset-2">hi@company.com</span>
+            </div>
+
+            <div class="mt-4 text-white ms-2 pb-5">
+              <i class="fa-solid fa-phone-volume a1 link-offset-2 " style="color: #f0f2f4;"></i>
+              <span class="ps-2 a1 link-offset-2 ">+1 (234) 567-8910</span>
+            </div>
+            </p>
+            <hr / class="text-white w-auto  d-block d-md-none bor">
+          </div>
+        </div>
+      </div>
+
+
+
+      <div class="row">
+        <div class="container  px-lg-5 px-md-5">
+          <hr / class="text-white d-block d-none d-lg-block d-md-block px-lg-5 px-md-5 mx-lg-5 bor">
+        </div>
+
+
+
+
+        <div class="col-md-12">
+          <div class="d-md-block d-none d-lg-none text-white ps-md-5 pt-5">
+            <a href="http://" class="text-white a2 fs-4 ">Home</a>
+            <a href="http://" class="text-white ps-5 a2 fs-4">About</a>
+            <a href="http://" class="text-white ps-5 a2 fs-4">Our Team</a>
+            <a href="http://" class="text-white ps-5 a2">Contact</a>
+
+          </div>
+
+          <nav class="navbar navbar-expand-lg  bg-dar  ">
+            <div class="container-fluid mt-4 pb-5 ">
+
+              <div
+                class="d-flex align-items-center justify-content-lg-between d-md-flex d-lg-none justify-content-md-between">
+
+                <!-- <button class="navbar-toggler d-none " type="button" data-bs-toggle="collapse"
+                  data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                  aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon "> 
+                  </span>
+                </button>-->
+
+                <button class="btn d-block d-md-none  ps-md-3 ps-0 ps-4" type="button" data-bs-toggle="offcanvas"
+                  data-bs-target="#staticBackdrop" aria-controls="staticBackdrop">
+                  <i class="fa-solid fa-bars fs-1" style="color: #ffffff;"></i>
+                </button>
+
+                <a class="navbar a2 text-white   d-block d-md-none ln-h become-font ps-2 ms-3 " href="#">Nicepage <i
+                    class="fa-regular fa-copyright " style="color: #ffffff;"></i> 2025.
+                  All Rights Reserved.</a>
+                <div class="">
+                  <a class="navbar-brand text-white text-center ps-md-3  pt-md-5 d-block d-none d-md-block "
+                    href="#">Nicepage <i class="fa-regular fa-copyright" style="color: #ffffff;"></i> 2025.
+                    All Rights Reserved.</a>
+                </div>
+              </div>
+
+              <div class="collapse navbar-collapse pb-5 d-none d-lg-block" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0  mb-5">
+                  <li class="nav-item">
+                    <a class="nav-link text-white ms-5 ps-4" aria-current="page" href="#">Home</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link text-white ps-5 " href="#">About</a>
+                  </li>
+
+                  <li class="nav-item">
+                    <a class="nav-link text-white ps-5" href="#">Our Team</a>
+                  </li>
+
+                  <li class="nav-item">
+                    <a class="nav-link text-white ps-5" href="#">Contact</a>
+                  </li>
+                </ul>
+                <a class="navbar-brand text-white   pe-5  " href="#">Nicepage <i class="fa-regular fa-copyright"
+                    style="color: #ffffff;"></i> 2025.
+                  All Rights Reserved.</a>
+              </div>
+
+
+            </div>
+
+
+          </nav>
+        </div>
+      </div>
+
+      <div class="offcanvas offcanvas-start w-50  footer-bg   d-block d-md-none" data-bs-backdrop="static" tabindex="-1"
+        id="staticBackdrop" aria-labelledby="staticBackdropLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="staticBackdropLabel"></h5>
+          <button type="button " class="btn-close d-block d-md-none  " data-bs-dismiss="offcanvas"
+            aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body  text-center">
+          <div class=" text-center off-font ">
+            <ul type="none" class="ps-0">
+              <li class="pt-2">
+                <a href="" class="a2  text-white ">Home</a>
+              </li>
+              <li class="pt-2">
+                <a href="" class="a2  text-white ">About</a>
+              </li>
+              <li class="pt-2">
+                <a href="" class="a2  text-white ">Our Team</a>
+              </li>
+              <li class="pt-2">
+                <a href="" class="a2  text-white ">Contact</a>
+              </li>
+            </ul>
+
+          </div>
+        </div>
+      </div> 
+    </div>
+
+  </section>
+
+
+
+
+  <section>
+    <div class="bott py-3">
+
+    </div>
+  </section>
+</body>
+
+</html>
